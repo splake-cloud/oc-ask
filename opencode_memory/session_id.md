@@ -1006,3 +1006,5 @@ AMENDMENT to previous line: item-10 premise WRONG — supervision existed under 
 01a22edc-4c15-754a-861d-2e1e5160e6e1 (pi, jett-8013 qwen3.8-flash-next-nvfp4, /data/agentic_trading) | GAP2026 seal re-hash CONFIRMED (396 inits, digest MATCH a5fdbc2e, exit 0) — registry closed at AT 32ca6bfa4; c1 card custodian commit AT a44b3b40c; RA skill commit d8d57efde
 
 01a1fae2-b16a-7261-ba2d-65f3560da3c0 (pi, openai-codex/gpt-6.1-sol, agentic_trading) | Retroactive archive of partial_signal_20261120 into ontology lab (DESCRIPTIVE/FITTED weight): study at ALIGNMENT_PROPOSED with HISTORICAL_BACKFILL flags, 4 claims (NULL headline: no deployable partial-GEFS rule; 00Z k10 45.10bps training association unconfirmed OOS), followup sidecar record, SPEC untouched; one disclosed structural reconcile DRIFT (NO_GO requires CLOSED, unreachable retroactively) reported to PM
+
+01a1fae2-b16a-7261-ba2d-65f3560da3c0 (pi, openai-codex/gpt-6.1-sol, agentic_trading) | PM ruling "closed overruled" implemented: reconcile.py NO_GO/CLOSED requirement overruled for HISTORICAL_BACKFILL archives (docs updated); partial_signal_20261120 reconcile now CLEAN 15/15, trend_day_rule regression CLEAN
