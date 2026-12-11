@@ -1252,3 +1252,4 @@ service-state-registry (pi, jett-8081-think qwen3.8-27b, /data/ops/service_state
 01a2557b-2661-747b-a35b-2d34ea8cc529 (pi, jett-8013 qwen3.8-flash-next-nvfp4, /data/agentic_trading) | Story Teller: _subs pronunciation layer + Surg-Bot spelling audition reel committed | market_data 1372538c9 pushed
 01a2557b-2661-747b-a35b-2d34ea8cc529 (pi, jett-8013 qwen3.8-flash-next-nvfp4, /data/agentic_trading) | Story Teller: Zuhrg-Bot pronunciation locked in _subs, both Zuhrg episodes re-rendered, committed | market_data 7d3c607d4 pushed
 01a2557b-2661-747b-a35b-2d34ea8cc529 (pi, jett-8013 qwen3.8-flash-next-nvfp4, /data/agentic_trading) | Story Teller: audition reels archived, page shows episodes only | market_data HEAD pushed
+01a2557b-2661-747b-a35b-2d34ea8cc529 (pi, jett-8013 qwen3.8-flash-next-nvfp4, /data/agentic_trading) | Story Teller: synthesized SFX bank x13 + [sfx:label] renderer support + demo, committed | market_data c65cd07e4 pushed
